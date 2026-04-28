@@ -17,7 +17,7 @@ export const AuthProvider = ({ children }) => {
           });
           setUser({ ...data, token });
         } catch (error) {
-          console.error(error);
+          // Token is invalid or expired, silently clear it
           localStorage.removeItem('token');
         }
       }
